@@ -1,8 +1,14 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.acebroom",
-        "sha256_cert_fingerprints": ["ED:3D:A6:86:4C:07:61:88:B9:53:97:0D:72:FA:07:EF:82:3E:00:34:2F:AE:6B:6E:2A:4C:D0:38:CB:63:B3:42"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.acebroom",
+      "sha256_cert_fingerprints": [
+        "A7:8A:6D:93:24:21:DF:9C:1F:4C:A3:01:E5:82:5C:27:4B:C3:12:C4:E4:5E:00:27:93:25:71:42:27:31:70:D7"
+      ]
+    }
+  }
+]
